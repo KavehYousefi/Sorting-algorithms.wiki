@@ -107,7 +107,8 @@ end function
 <p>
 An exemplary implementation in Common Lisp shall follow, the same requires the <i>Bordeaux-Threads</i> library [ionescu2016bordeauxthreads] in order to provide the multithreading capabilities tharfed by the algorithm:
 </p>
-<pre>
+
+```
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;; -- Import of libraries and definition of package.               -- ;;
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
@@ -151,7 +152,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
             (loop
               for    element of-type T in (the list candidate)
               always (typep element element-type)))))
-    `(satisfies ,predicate)))
+    ``(satisfies ,predicate)))
 
 ;;; -------------------------------------------------------
 
@@ -230,62 +231,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
       (bt:join-thread sorting-thread))
     
     (the numeric-vector output-sequence)))
-</pre>
-
-
-<h1>Generalization</h1>
-<p>
-  The restriction to elements from the set of real values, or an even more stringent subdivision pandering to the implementation host's delay routine's argument type, may be mitigated by a form of indirection that accords to every element intended for sorting a compatible surrogate desumed from the admissible sleeping operation's type.
-</p>
-<p>
-  If, an example being adduced, a sequence of strings shall be sorted in an ascending mode by their character count, any among these tallies produces a non-negative integral value, and by mediation of which data type, in most programming languages homologated in its nature for immediate application to the delay invocation, already an apropos delegate.
-</p>
-<p>
-  Transcriptions subsumed into this conceptual species experience their employment, among other circumstances, in hashing functions and the comparison of arbitrary objects, such as endorsed by the Java <code>Comparator</code> interface.
-</p>
-
-<p>
-  The following pseudocode shall procure a variation on the already defines basic algorithm, extended by a function, <code>getElementDelay (element : any)</code>, which for an element of any type returns a delay in the appropriate time unit commensurable to the input's “size”.
-</p>
-<pre>
-{ Reckons and returns a numeric delay for the input element. }
-function getElementDelay (element : any)
-  { Implementation and returning of a numeric value conformant with }
-  { the sleep function for the element argument.                    }
-end function
-&nbsp;
-function sleepSort (inputSequence : any[0..*])
-  let sortedSequence ← empty sorted sequence of any objects
-  let sortingThreads ← empty set of threads
-  { Generate for each element in the inputSequence a thread and store }
-  { it in the sortingThreads.                                         }
-  for each element in inputSequence do
-    { Each element's thread, when started, waits a number of       }
-    { time units tantamount to the element's value, ere adding the }
-    { element to the sortingThreads.                               }
-    let elementThread ← make thread
-                          let delay ← getElementDelay (element)
-                          sleep (delay)
-                          append element to tail of sortedSequence
-                        end thread
-    &nbsp;
-    sortingThreads ← sortingThreads ∪ elementThread
-  end for
-  &nbsp;
-  { Start the sortingThreads in an approximate parallel fashion. }
-  for thread in sortingThreads do
-    start thread
-  end for
-  &nbsp;
-  { Ensure all sortingThreads' complection by joining the same. }
-  for thread in sortingThreads do
-    join thread
-  end for
-  &nbsp;
-  return sortedSequence
-end function
-</pre>
-
+```
 
 <h1>Assessment</h1>
 Sleep sort's properties, in particular its performance and its frailties, have been the subject of chiefly informal online disquisitions ([stackoverflow2011q6474318], [quora2012whatissleepsort], [reddit2020_4chansleepsort]).
@@ -312,18 +258,18 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
 </p>
 <p>
   Belwariar ([belwariar2023sleepsort]) proposes a time complexity of
-  <div><i>O(N log(N) + max(input))</i></div>
+  $$O(N \text{log}(N) + \text{max}(input))$$
   for an input sequence <i>input</i> with a tally of <i>N</i> elements, where <i>max(input)</i> designates the largest element.
 </p>
 <p>
-  The solution derives from two distinct provenances: Imprimis, the thread castaldy is naturally relayed to the operating system's (OS) scheduling component, the priority queue, its most common crebritude in expected performance, begotten by its induction of all <i>input</i> elements, resolves to <i>O(N log(N))</i>.
+  The solution derives from two distinct provenances: Imprimis, the thread castaldy is naturally relayed to the operating system's (OS) scheduling component, the priority queue, its most common crebritude in expected performance, begotten by its induction of all <i>input</i> elements, resolves to $O(N \text{log}(N))$.
 </p>
 <p>
-  Its second moeity, <i>O(max(input))</i>, emanates from the resting threads, the same are awoken in a sequence commensurate to each element's represented duration; the largest among which, denoted as <i>max(input)</i>, produces the worst case.
+  Its second moeity, $O(\text{max}(input))$, emanates from the resting threads, the same are awoken in a sequence commensurate to each element's represented duration; the largest among which, denoted as <i>max(input)</i>, produces the worst case.
 </p>
 <p>
   The two constituents' champarty produces sleep sort's estimated complexity:
-  <div><i>O(sleep_sort) = O(insertionTime) + O(maximumDelayTime) = O(N log(N) + max(input))</i></div>
+  $$O(\text{sleepSort}) = O(\text{insertionTime}) + O(\text{maximumDelayTime}) = O(N \text{log}(N) + \text{max}(input))$$
 </p>
 
 <h1>Bibliography</h1>
