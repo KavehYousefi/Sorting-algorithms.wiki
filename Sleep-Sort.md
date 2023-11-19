@@ -224,7 +224,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
     (declare (type numeric-vector output-sequence))
     (declare (type thread-list    sorting-threads))
     
-    ;; Ensure all SORTING-THREADS' completing by waiting for their
+    ;; Ensure all SORTING-THREADS' completion by waiting for their
     ;; termination.
     (dolist (sorting-thread sorting-threads)
       (declare (type bt:thread sorting-thread))
