@@ -118,9 +118,11 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 ;;; -------------------------------------------------------
 
 (defpackage :sleep-sort
-  (:use
-    :cl
-    :bordeaux-threads))
+  (:import-from :bordeaux-threads
+                #:join-thread
+                #:make-thread
+                #:thread)
+  (:use :cl))
 
 (in-package :sleep-sort)
 
@@ -212,7 +214,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
     (bt:make-thread
       #'(lambda ()
           (sleep element)
-          (vector-push-extend element output-sequence)
+          (vector-push element output-sequence)
           (values)))))
 
 ;;; -------------------------------------------------------
@@ -237,10 +239,11 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
   "Sorts the SEQUENCE-TO-SORT according to the \"sleep sort\" algorithm
    and returns a vector comprehending its rearranged elements."
   (declare (type numeric-sequence sequence-to-sort))
-  (let* ((output-sequence (make-array 0
+  (let* ((output-sequence (make-array
+                            (length sequence-to-sort)
                             :element-type    'non-negative-number
                             :initial-element 0
-                            :adjustable      T
+                            :adjustable      NIL
                             :fill-pointer    0))
          (sorting-threads (generate-sorting-threads sequence-to-sort
                                                     output-sequence)))
