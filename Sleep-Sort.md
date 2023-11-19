@@ -2,7 +2,7 @@
 
 <h1>Origin</h1>
 <p>
-  The sleep sort algorithm originated in a <i>4chan</i> forum post by an anonymous user, issued on January 20th, 2011, at 12:22 o'clock, and formulated as a bash script. Extracted, approximately in an ipsissima verba fashion, bar its formatting, the initial communication comprised the following:[4chan2011geniussleepsort]
+  The sleep sort algorithm originated in a <i>4chan</i> forum post by an anonymous user, issued on January 20th, 2011, at 12:22 o'clock, and formulated as a bash script. Extracted, approximately in an <i>ipsissima verba</i> fashion, bar its formatting, the initial communication comprised the following:[4chan2011geniussleepsort]
 </p>
 <pre>
 Genius sorting algorithm: Sleep sort
@@ -372,6 +372,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
           </li>
         </ul>
       </li>
+     <li>Enumerates several disadvantages.</li>
     </ul>
   </div>
 <p>
