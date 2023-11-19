@@ -152,7 +152,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
             (loop
               for    element of-type T in (the list candidate)
               always (typep element element-type)))))
-    ``(satisfies ,predicate)))
+    `(satisfies ,predicate)))
 
 ;;; -------------------------------------------------------
 
@@ -239,33 +239,33 @@ Sleep sort's properties, in particular its performance and its frailties, have b
 <h2>Dependencies</h2>
 The algorithm's exact behavior constitutes a dependency upon several aspects:
 <ol>
-  <li><strong>The programming language's delay facility:</strong> The underlying language's prorogation mechanism in its foundational nature, that is, the presence as well as the granularity, influence the sorting behest's actual timing. QBasic's <code>sleep</code> statement, as a forbisen, admits merely integral values as specifiers for seconds, whereas Java accommodates a range of milliseconds through nanoseconds mediated by the same type; bash and Common Lisp extend the cognominant operation's range into floating-point precision, which subsumes the contingency for fractions of seconds, protruding into the milliseconds realm.</li>
+  <li><strong>The programming language's delay facility:</strong> The underlying language's prorogation mechanism in its foundational nature, that is, the presence as well as the granularity, influence the sorting behest's actual timing. QBasic's <code>sleep</code> statement, as a forbisen, admits merely integral values as specifiers for seconds, whereas Java accommodates a range of milliseconds through nanoseconds mediated by the same type when utilizing the method <code>Thread.sleep(…)</code>; bash and Common Lisp extend the cognominant operation's range into floating-point precision, which subsumes the contingency for fractions of seconds, protruding into the milliseconds realm.</li>
   
   <li><strong>Timer reliability:</strong> A second facette of the temporal facility, independent of its granular conformation, relates to the timing device's accuracy in its sampling. Even if, theoretically, vouching for milliseconds or nanoseconds in its clock's subdivision, the scheduling may still deviate from a punctual delivery. This means, as an example, that a thread homologated to schedule for activation after 500 milliseconds may not actually be triggered at such pace, but rather, say, just after 510 milliseconds — depending on the system's intrinsics, capabilities, and current state.</li>
   
-  <li><strong>The priority queue:</strong> An ultimate bailiwick accorded to the operating system, the management of threads or processes in the desinent instance relays to the infrastructure's tier endowed with the competence of a responsible priority queue. A user on the platform <i>reddit</i> ([reddit2020_4chansleepsort]), an example being adduced, reports that the Linux scheduler's temporal performance has degraded from O(1) to O(logN) in more recent versions.</li>
+  <li><strong>The priority queue:</strong> An ultimate bailiwick accorded to the operating system, the management of threads or processes in the desinent instance relays to the infrastructure's tier endowed with the competence of a responsible priority queue. A user on the platform <i>reddit</i> ([reddit2020_4chansleepsort]), an example being adduced, reports that the Linux scheduler's temporal performance has degraded from $O(1)$ to $O(\text{log}(N))$ in more recent versions.</li>
 </ol>
 
 <h2>Time Complexity</h2>
 <p>
-  The measurement of sleep sort's performance in terms of temporal impositions constitutes an exercise encumbered with several convolutions, accruing to the points explicated in the preceding section its dioristic respondency to the processed data items' own forms.
+  The measurement of sleep sort's performance in terms of temporal impositions constitutes an exercise encumbered with several convolutions, accruing to the points explicated in the preceding section its dioristic respondency to the processed data items' own forms, that is, the input elements as qualities in addition to their quantitative assessment.
 </p>
 <p>
-  As is the wont with common supputations of the <i>big O</i> metric, the handling of objects proceeds in a Procrustean manner: each such member is considered an atomic entity of equipollent contribution to its peers. A raminification of this avenue in consideration, the quantity as a paravaunt and exclusive property participates in the <i>O</i> reckoning.
+  As is the wont with common supputations of the <i>big O</i> metric, the handling of objects proceeds in a Procrustean manner: each such member is considered an atomic entity of equipollent contribution to its peers. A raminification of this avenue in consideration, the quantity as a paravaunt and exclusive property participates in the $O$ reckoning.
 </p>
 <p>
-  Sleep sort's haecceity inflicts a congenital infraction to this system: Not only the quantity, but the elements as values themselves ought to be adhibited attention during the <i>O</i> calculation process.
+  Sleep sort's haecceity inflicts a congenital infraction to this system: Not only the quantity, but the elements as values themselves ought to be adhibited attention during the $O$ calculation process.
 </p>
 <p>
   Belwariar ([belwariar2023sleepsort]) proposes a time complexity of
   $$O(N \text{log}(N) + \text{max}(input))$$
-  for an input sequence <i>input</i> with a tally of <i>N</i> elements, where <i>max(input)</i> designates the largest element.
+  for an input sequence $input$ with a tally of $N$ elements, where $\text{max}(input)$ designates the largest member.
 </p>
 <p>
-  The solution derives from two distinct provenances: Imprimis, the thread castaldy is naturally relayed to the operating system's (OS) scheduling component, the priority queue, its most common crebritude in expected performance, begotten by its induction of all <i>input</i> elements, resolves to $O(N \text{log}(N))$.
+  The solution derives from two distinct provenances: Imprimis, the thread castaldy is naturally relayed to the operating system's (OS) scheduling component, the priority queue, its most common crebritude in expected performance, begotten by its induction of all $input$ elements, resolves to $O(N \text{log}(N))$.
 </p>
 <p>
-  Its second moeity, $O(\text{max}(input))$, emanates from the resting threads, the same are awoken in a sequence commensurate to each element's represented duration; the largest among which, denoted as <i>max(input)</i>, produces the worst case.
+  Its second moeity, $O(\text{max}(input))$, emanates from the resting threads, the same are awoken in a sequence commensurate to each element's represented duration; the largest among which, denoted as $\text{max}(input)$, produces the worst case.
 </p>
 <p>
   The two constituents' champarty produces sleep sort's estimated complexity:
@@ -393,7 +393,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
   <div><a href="https://bordeaux-threads.common-lisp.dev/" target="_blank">https://bordeaux-threads.common-lisp.dev/</a></div>
   <div>Notes:
     <ul>
-      <li>Describes the Common Lisp concurrency library "Bordeaux Threads".</li>
+      <li>Describes the Common Lisp concurrency library <i>Bordeaux Threads</i>.</li>
     </ul>
   </div>
 </p>
