@@ -105,7 +105,7 @@ end function
   A requisitum to the asynchronous operative principle that impels the algorithm, an implementing programming language ought to accommodate some warklume for parallel executions, or a sufficiently potent approximation thereof upon the veridical means' lacuna. The original bash script, by its standard not endowed with more sophisticated implements, resorted to background processes; while most programming languages, either as a consequence of their inherent dation, or as a contingent of advenient libraries, will most likely resort to threads.
 </p>
 <p>
-An exemplary implementation in Common Lisp shall follow, the same requires the <i>Bordeaux-Threads</i> library [ionescu2016bordeauxthreads] in order to provide the multithreading capabilities tharfed by the algorithm:
+An exemplary implementation in Common Lisp shall follow, the same requires the <i>Quicklisp</i> library manager [beane2015quicklispbeta] and the <i>Bordeaux-Threads</i> library [ionescu2016bordeauxthreads] in order to provide the multithreading capabilities tharfed by the algorithm:
 </p>
 
 ```
@@ -238,17 +238,17 @@ Sleep sort's properties, in particular its performance and its frailties, have b
 
 <h2>Dependencies</h2>
 The algorithm's exact behavior constitutes a dependency upon several aspects:
-<ol>
+<ul>
   <li><strong>The programming language's delay facility:</strong> The underlying language's prorogation mechanism in its foundational nature, that is, the presence as well as the granularity, influence the sorting behest's actual timing. QBasic's <code>sleep</code> statement, as a forbisen, admits merely integral values as specifiers for seconds, whereas Java accommodates a range of milliseconds through nanoseconds mediated by the same type when utilizing the method <code>Thread.sleep(…)</code>; bash and Common Lisp extend the cognominant operation's range into floating-point precision, which subsumes the contingency for fractions of seconds, protruding into the milliseconds realm.</li>
   
   <li><strong>Timer reliability:</strong> A second facette of the temporal facility, independent of its granular conformation, relates to the timing device's accuracy in its sampling. Even if, theoretically, vouching for milliseconds or nanoseconds in its clock's subdivision, the scheduling may still deviate from a punctual delivery. This means, as an example, that a thread homologated to schedule for activation after 500 milliseconds may not actually be triggered at such pace, but rather, say, just after 510 milliseconds — depending on the system's intrinsics, capabilities, and current state.</li>
   
   <li><strong>The priority queue:</strong> An ultimate bailiwick accorded to the operating system, the management of threads or processes in the desinent instance relays to the infrastructure's tier endowed with the competence of a responsible priority queue. A user on the platform <i>reddit</i> ([reddit2020_4chansleepsort]), an example being adduced, reports that the Linux scheduler's temporal performance has degraded from $O(1)$ to $O(\text{log}(N))$ in more recent versions.</li>
-</ol>
+</ul>
 
 <h2>Time Complexity</h2>
 <p>
-  The measurement of sleep sort's performance in terms of temporal impositions constitutes an exercise encumbered with several convolutions, accruing to the points explicated in the preceding section its dioristic respondency to the processed data items' own forms, that is, the input elements as qualities in addition to their quantitative assessment.
+  The measurement of sleep sort's performance in terms of temporal impositions constitutes an exercise encumbered with several convolutions, accruing to the points explicated in the preceding section its dioristic respondency to the processed data items' own forms, that is, the input elements as qualities in addition to their quantitative assessment. In its foundational principle, sleep sort relays the intricateness woning in the input sequence elements' correct arrangement to the efforts of the implementing programming language and its host infrastructure, in particular the operating system's task scheduler, by whose mediation a kenspeckle mete of opacity is introduced into the analysis.
 </p>
 <p>
   As is the wont with common supputations of the <i>big O</i> metric, the handling of objects proceeds in a Procrustean manner: each such member is considered an atomic entity of equipollent contribution to its peers. A raminification of this avenue in consideration, the quantity as a paravaunt and exclusive property participates in the $O$ reckoning.
@@ -309,6 +309,17 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
       <li>Produces an implementation in the Java programming language.</li>
       <li>Proffers an assumption regarding the time complexity.</li>
       <li>Enumerates several disadvantages.</li>
+    </ul>
+  </div>
+</p>
+
+<p>
+  <div>[beane2015quicklispbeta]</div>
+  <div>Zach Beane, <i>Quicklisp beta</i>, April 30th, 2015<div>
+  <div><a href="https://www.quicklisp.org/beta/" target="_blank">https://www.quicklisp.org/beta/</a></div>
+  <div>Notes:
+    <ul>
+      <li>Presents the Quicklisp library manager for Common Lisp.</li>
     </ul>
   </div>
 </p>
