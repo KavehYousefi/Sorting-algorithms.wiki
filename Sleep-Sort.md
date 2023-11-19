@@ -130,14 +130,6 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 ;; -- Declaration of types.                                        -- ;;
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
-(deftype non-negative-number ()
-  "The ``non-negative-number'' type defines a real-valued number greater
-   than or equal to zero (0), and thus capable of being an argument to
-   the Common Lisp ``sleep'' function."
-  '(real 0 *))
-
-;;; -------------------------------------------------------
-
 (deftype list-of (&optional (element-type '*))
   "The ``list-of'' type defines a list composed of zero or more
    elements, each member of which conforms to the ELEMENT-TYPE,
@@ -156,17 +148,38 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 
 ;;; -------------------------------------------------------
 
-(deftype numeric-list ()
-  "The ``numeric-list'' type defines a list composed of zero or more
-   non-negative real numbers."
-  '(list-of non-negative-number))
+(deftype sequence-of (&optional (element-type '*))
+  "The ``sequence-of'' type defines a sequence composed of zero or more
+   elements, each member of which conforms to the ELEMENT-TYPE,
+   defaulting to the generic sentinel ``*''."
+  (let ((predicate (gensym)))
+    (declare (type symbol predicate))
+    (setf (symbol-function predicate)
+      #'(lambda (candidate)
+          (declare (type T candidate))
+          (and
+            (typep candidate 'sequence)
+            (every
+              #'(lambda (element)
+                  (declare (type T element))
+                  (typep element element-type))
+              (the sequence candidate)))))
+    `(satisfies ,predicate)))
 
 ;;; -------------------------------------------------------
 
-(deftype thread-list ()
-  "The ``thread-list'' type defines a list composed of zero or more
-   ``thread'' objects."
-  '(list-of bt:thread))
+(deftype non-negative-number ()
+  "The ``non-negative-number'' type defines a real-valued number greater
+   than or equal to zero (0), and thus capable of being an argument to
+   the Common Lisp ``sleep'' function."
+  '(real 0 *))
+
+;;; -------------------------------------------------------
+
+(deftype numeric-sequence ()
+  "The ``numeric-sequence'' type defines a list composed of zero or more
+   non-negative real numbers."
+  '(sequence-of non-negative-number))
 
 ;;; -------------------------------------------------------
 
@@ -174,6 +187,13 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
   "The ``numeric-vector'' type defines a vector composed of zero or more
    non-negative real numbers."
   '(vector non-negative-number *))
+
+;;; -------------------------------------------------------
+
+(deftype thread-list ()
+  "The ``thread-list'' type defines a list composed of zero or more
+   ``thread'' objects."
+  '(list-of bt:thread))
 
 
 
@@ -201,19 +221,22 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
   "Generates for each element in the SEQUENCE-TO-SORT a thread
    responsible for its \"sleep\" and consecutive insertion into the
    OUTPUT-SEQUENCE, and returns these threads in a list."
-  (declare (type numeric-list   sequence-to-sort))
-  (declare (type numeric-vector output-sequence))
+  (declare (type numeric-sequence sequence-to-sort))
+  (declare (type numeric-vector   output-sequence))
   (the thread-list
-    (loop
-      for     element of-type non-negative-number in sequence-to-sort
-      collect (prepare-thread-for-element element output-sequence))))
+    (map 'list
+      #'(lambda (element)
+          (declare (type non-negative-number element))
+          (the bt:thread
+            (prepare-thread-for-element element output-sequence)))
+      sequence-to-sort)))
 
 ;;; -------------------------------------------------------
 
 (defun sleep-sort (sequence-to-sort)
   "Sorts the SEQUENCE-TO-SORT according to the \"sleep sort\" algorithm
    and returns a vector comprehending its rearranged elements."
-  (declare (type numeric-list sequence-to-sort))
+  (declare (type numeric-sequence sequence-to-sort))
   (let* ((output-sequence (make-array 0
                             :element-type    'non-negative-number
                             :initial-element 0
