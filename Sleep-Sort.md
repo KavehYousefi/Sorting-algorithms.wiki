@@ -316,7 +316,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
 <p>
   <div>[belwariar2023sleepsort]</div>
   <div>Rachit Belwariar, <i>Sleep Sort – The King of Laziness / Sorting while Sleeping</i>, November 16th, 2023</div>
-  <div><a href="https://www.geeksforgeeks.org/sleep-sort-king-laziness-sorting-sleeping/" target="_blank">https://www.geeksforgeeks.org/sleep-sort-king-laziness-sorting-sleeping/"</a></div>
+  <div><a href="https://www.geeksforgeeks.org/sleep-sort-king-laziness-sorting-sleeping/" target="_blank">https://www.geeksforgeeks.org/sleep-sort-king-laziness-sorting-sleeping/</a></div>
   <div>Notes:
     <ul>
       <li>Describes the sleep sort algorithm.</li>
