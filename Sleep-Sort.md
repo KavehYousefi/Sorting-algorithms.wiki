@@ -251,11 +251,10 @@ function getElementDelay (element : any)
   { Implementation and returning of a numeric value conformant with }
   { the sleep function for the element argument.                    }
 end function
-
+&nbsp;
 function sleepSort (inputSequence : any[0..*])
   let sortedSequence ← empty sorted sequence of any objects
   let sortingThreads ← empty set of threads
-  
   { Generate for each element in the inputSequence a thread and store }
   { it in the sortingThreads.                                         }
   for each element in inputSequence do
@@ -267,20 +266,20 @@ function sleepSort (inputSequence : any[0..*])
                           sleep (delay)
                           append element to tail of sortedSequence
                         end thread
-    
+    &nbsp;
     sortingThreads ← sortingThreads ∪ elementThread
   end for
-  
+  &nbsp;
   { Start the sortingThreads in an approximate parallel fashion. }
   for thread in sortingThreads do
     start thread
   end for
-  
+  &nbsp;
   { Ensure all sortingThreads' complection by joining the same. }
   for thread in sortingThreads do
     join thread
   end for
-  
+  &nbsp;
   return sortedSequence
 end function
 </pre>
@@ -311,9 +310,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
 </p>
 <p>
   Belwariar ([belwariar2023sleepsort]) proposes a time complexity of
-  <div>
-    <i>O(N log(N) + max(input))</i>
-  </div>
+  <div><i>O(N log(N) + max(input))</i></div>
   for an input sequence <i>input</i> with a tally of <i>N</i> elements, where <i>max(input)</i> designates the largest element.
 </p>
 <p>
@@ -324,9 +321,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
 </p>
 <p>
   The two constituents' champarty produces sleep sort's estimated complexity:
-  <div>
-    <i>O(sleep_sort) = O(insertionTime) + O(maximumDelayTime) = O(N log(N) + max(input))</i>
-  </div>
+  <div><i>O(sleep_sort) = O(insertionTime) + O(maximumDelayTime) = O(N log(N) + max(input))</i></div>
 </p>
 
 <h1>Bibliography</h1>
@@ -424,7 +419,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
 
 <p>
   <div>[bl0ckeduser2020geniussortalg]</div>
-  <div>The 4chan contributors, "Genius sorting algorithm: Sleep sort", 31st December, 2020
+  <div>The 4chan contributors, <i>Genius sorting algorithm: Sleep sort</i>, 31st December, 2020
   <div><a href="https://web.archive.org/web/20151231221001/http://bl0ckeduser.github.io/sleepsort/sleep_sort_trimmed.html" target="_blank">https://web.archive.org/web/20151231221001/http://bl0ckeduser.github.io/sleepsort/sleep_sort_trimmed.html</a></div>
   <div>Notes:
     <ul>
@@ -530,7 +525,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
   <div>[stackoverflow2008q200469]</div>
   <div>
     The Stack Overflow contributors,
-    "What is the difference between a process and a thread?",
+    <i>What is the difference between a process and a thread?</i>,
     October 14th, 2008
   </div>
   <div><a href="https://stackoverflow.com/questions/200469/what-is-the-difference-between-a-process-and-a-thread" target="_blank">https://stackoverflow.com/questions/200469/what-is-the-difference-between-a-process-and-a-thread</a></div>
@@ -610,7 +605,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
 
 <p>
   <div>[stackoverflow2011q6474318]</div>
-  <div>The Stack Overflow contributors, "What is the time complexity of the sleep sort?", June 24th, 2011</div>
+  <div>The Stack Overflow contributors, <i>What is the time complexity of the sleep sort?</i>, June 24th, 2011</div>
   <div><a href="https://stackoverflow.com/questions/6474318/what-is-the-time-complexity-of-the-sleep-sort">https://stackoverflow.com/questions/6474318/what-is-the-time-complexity-of-the-sleep-sort</a></div>
   <div>Notes:
     <ul>
@@ -636,7 +631,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
 
 <p>
   <div>[stackoverflow2020q59601665]<div>
-  <div>The Stack Overflow contributors, "Trying to fork a process in bash script", January 5th, 2020</div>
+  <div>The Stack Overflow contributors, <i>Trying to fork a process in bash script</i>, January 5th, 2020</div>
   <div><a href="https://stackoverflow.com/questions/59601665/trying-to-fork-a-process-in-bash-script" target="_blank">https://stackoverflow.com/questions/59601665/trying-to-fork-a-process-in-bash-script</a></div>
   <div>Notes:
     <ul>
