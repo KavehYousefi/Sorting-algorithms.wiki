@@ -101,10 +101,12 @@ end function
 
 
 <h2>Implementation</h2>
-A requisitum to the asynchronous operative principle that impels the algorithm, an implementing programming language ought to accommodate some warklume for parallel executions, or a sufficiently potent approximation thereof upon the veridical means' lacuna. The original bash script, by its standard not endowed with more sophisticated implements, resorted to background processes; while most programming languages, either as a consequence of their inherent dation, or as a contingent of advenient libraries, will most likely resort to threads.
-
+<p>
+  A requisitum to the asynchronous operative principle that impels the algorithm, an implementing programming language ought to accommodate some warklume for parallel executions, or a sufficiently potent approximation thereof upon the veridical means' lacuna. The original bash script, by its standard not endowed with more sophisticated implements, resorted to background processes; while most programming languages, either as a consequence of their inherent dation, or as a contingent of advenient libraries, will most likely resort to threads.
+</p>
+<p>
 An exemplary implementation in Common Lisp shall follow, the same requires the <i>Bordeaux-Threads</i> library [ionescu2016bordeauxthreads] in order to provide the multithreading capabilities tharfed by the algorithm:
-
+</p>
 <pre>
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;; -- Import of libraries and definition of package.               -- ;;
