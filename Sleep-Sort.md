@@ -54,14 +54,14 @@ example usage:
   <li>the, at its inchoate state empty, sequence to collect the sorted elements, <i>sortedSequence</i>,</li>
   <li>and an initially empty set of threads, <i>sortingThreads</i>,</li>
 </ul>
-<p>the following holds:</p>
-<ul>
+<p>the following applies:</p>
+<ol>
   <li>Generate for each element <i>e</i> of the input sequence <i>inputSequence</i> a new thread <i>t</i> which, upon its its invocation, inserts <i>e</i> at the rear of the <i>outputSequence</i>.</li>
   <li>Delay, or <i>sleep</i>, the thread <i>t</i> for a number of time units equal to the value of <i>e</i>.</li>
   <li>Insert <i>t</i> at any position into the <i>sortingThreads</i>.</li>
   <li>Start each thread in the <i>sortingThreads</i>.</li>
   <li>Wait until each thread in the <i>sortingThreads</i> has completed its operation.</li>
-</ul>
+</ol>
 <p>Ensuing from these stages, the <i>outputSequence</i> should comprehend the sorted elements of the <i>inputSequence</i>.</p>
 
 <p>A formulation of the algorithm as a function from an input sequence, which comprehends the unsorted non-negative real numbers, to their sorted equivalents in a new collection, shall be adduced in the following:</p>
@@ -364,10 +364,10 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
             Assumes an overall time complexity of
               <div><i>O(N * log(N) + max(input))</i>,</div>
             where
-            <div>
-              <div><i>input</i> — the input array</div>
-              <div><i>N</i> — number of elements in the input array.</div>
-            </div>
+            <ul>
+              <li><i>input</i> — the input array</li>
+              <li><i>N</i> — number of elements in the input array.</li>
+            </ul>
           </li>
           <li>This is founded upon several points:
             <ul>
@@ -447,14 +447,14 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
       <li>Presents a pseudocode formulation:
 <pre>
   procedure printNumber(n) 
-      sleep n seconds 
-      print n 
+    sleep n seconds 
+    print n 
   end 
-   
+  &nbsp;
   for arg in args 
-      run printNumber(arg) in background 
+    run printNumber(arg) in background 
   end 
-  wait for all processes to finish 
+  wait for all processes to finish
 </pre>
       </li>
       <li>Discusses enhancements of the algorithm.</li>
@@ -622,7 +622,7 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
   <div>Notes:
     <ul>
       <li>Discusses the forking of processes in bash, realized via the <code>&</code> option.</li>
-      <li>Mentions that an immediate "fork" command is not available in bash.</li>
+      <li>Mentions that an immediate “fork” command is not available in bash.</li>
       <li>Instead, its effect can be simulated via <code>&</code>.</li>
   </div>
 </p>
