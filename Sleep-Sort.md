@@ -4,7 +4,8 @@
 <p>
   The sleep sort algorithm originated in a <i>4chan</i> forum post by an anonymous user, issued on January 20th, 2011, at 12:22 o'clock, and formulated as a bash script. Extracted, approximately in an <i>ipsissima verba</i> fashion, bar its formatting, the initial communication comprised the following:[4chan2011geniussleepsort]
 </p>
-<pre>
+
+```
 Genius sorting algorithm: Sleep sort
 
 1 Name: Anonymous 2011-01-20 12:22
@@ -24,7 +25,7 @@ wait
 
 example usage:
 ./sleepsort.bash 5 3 6 3 6 3 1 4 7
-</pre>
+```
 
 <p>
   The paravaunt significance's apportionment appertains to the function <code>f</code>, an operative unit dedicated to each of the input sequence's element's sorting by application of a twissel of steps:
@@ -471,24 +472,25 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
       <li>Discusses the sleep sort algorithm.</li>
       <li>
         Mentions the introduction of assumptions on the runtime of
-        the operating system's process scheduler.</li>
+        the operating system's process scheduler.
+      </li>
       <li>
-        Adduces the conjecture that the sleep sort algorithm fails if any
+        <div>Adduces the conjecture that the sleep sort algorithm fails if any
         of the numbers is smaller than the amount of time requisite for the
-        original list's processing.
-        o As an example: if a million numbers had to be sorted, with the
-          first being equal to 2, the last equaling 1, the printing of 2
-          would precede the other elements' output.
+        original list's processing.</div>
+        <div>As an example: if a million numbers had to be sorted, with the
+        first being equal to 2, the last equaling 1, the printing of 2
+        would precede the other elements' output.</div>
       </li>
       <li>Mentions that the current Linux scheduler (at the time of the writing)
-        ostends a scheduling time of O(logN), whereas the older scheduler,
-        in the versions less than or equal to 2.6.22, exhibited O(1).</li>
+        ostends a scheduling time of $O(logN)$, whereas the older scheduler,
+        in the versions less than or equal to 2.6.22, exhibited $O(1)$.</li>
       <li>One user's suggestion for an enhancement:
         <ol>
-          <li>Determine the input list's length, N.</li>
+          <li>Determine the input list's length, $N$.</li>
           <li>
-            <div>For each element list[i] at position i:</div>
-            <div>&nbsp;&nbsp;sleep (list[i] + n - i) ticks.</div>
+            <div>For each element $list[i]$ at position $i$:</div>
+            <div>&nbsp;&nbsp;sleep $(list[i] + n - i)$ ticks.</div>
           </li>
         </ol>
       </li>
