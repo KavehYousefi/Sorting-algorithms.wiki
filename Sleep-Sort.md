@@ -366,6 +366,10 @@ The same group of researchers, augmented by further participants, refers to slee
 The technique's beneficial attributes have experienced their incorporation in a circumstance imbued with elevated pertinence to pragmatism in the year 2020 by the <i>Puma</i> project, a web server implemented as a coefficiency of the Ruby programming language and the <i>Rack</i> web server interface, in its fifth rendition. The sleep sort algorithm's administration, pursued as a <i>ballon d'essai</i> contemporaneous to the release, intersperses points of heeding to the web socket by sorting the workers by ascending degree of their current workload: The “sleep” duration grows in commensuration with the busyness factor.[berkopec2020pumafaster]
 
 
+<h1>Related Subjects</h1>
+This more recent algorithm should not be confounded with a nearly cognominant sorting program, <i>sleepsort</i>, discovered by Jonathan Traugott and presented in the year 1989, the same derives from a perquisition of <i>merge sort</i>.[traugott1989deductive]
+
+
 <h1>Bibliography</h1>
 <p>
   <div>[4chan2011geniussleepsort]</div>
@@ -728,7 +732,7 @@ The technique's beneficial attributes have experienced their incorporation in a 
   <div>Notes:
     <ul>
       <li>Please note that the text, for my personal, comprehension has been translated from its Japanese original to an English language variant by adminiculum of the <i>Google Translate</i> online service, located under <a href="https://translate.google.com/" target="_blank">https://translate.google.com/</a>.</li>
-      <li>Translated title and subtitle: <i>Movement control method to equalize RSSI of autonomous robots</i></li>
+      <li>Translated title and subtitle: <i>Movement control method to equalize RSSI of autonomous robots</i>.</li>
       <li>Demonstrates a newly developed algorithm for the generation of ad-hoc networks that employs a mickle quantity of small autonomous robots, the same avail themselves with immediate communication and the <i>received signal strength indicator</i> (RSSI) metric in order to maintain the appropriated distances among each other.</li>
       <li>At any instant, a disjunct set of states may be assumed by a robot: <i>standby</i>, <i>moving</i>, or <i>reference</i>.</li>
       <li>At its inchoation, each robot resides in the standby state.</li>
@@ -754,11 +758,24 @@ The technique's beneficial attributes have experienced their incorporation in a 
   <div>Notes:
     <ul>
       <li>Please note that the text, for my personal, comprehension has been translated from its Japanese original to an English language variant by adminiculum of the <i>Google Translate</i> online service, located under <a href="https://translate.google.com/" target="_blank">https://translate.google.com/</a>.</li>
-      <li>Translated title and subtitle: <i></i></li>
       <li>Demonstrates a newly developed deployment method of <i>wireless mesh network</i> (WMN).</li>
       <li>Utilizes a group of mobile robots, their accoutrements entailing a wireless transceiver</li>
       <li>Radio signal strength indicators (RSSI) are used to deploy the WMN.</li>
       <li>Mentions the sleep sort algorithm in the context of <i>sleep sort coefficients</i>.</li>
+    </ul>
+  </div>
+</p>
+
+<p>
+  <div>[traugott1989deductive]</div>
+  <div>Jonathan Traugott, <i>Deductive Synthesis of Sorting Programs</i>, 1989</div>
+  <div><a href="https://www.sciencedirect.com/science/article/pii/S0747717189800409/pdfft?md5=959b89ae2eafa3cf4b49e31aa7c668d4&pid=1-s2.0-S0747717189800409-main.pdf" target="_blank">https://www.sciencedirect.com/science/article/pii/S0747717189800409/pdfft?md5=959b89ae2eafa3cf4b49e31aa7c668d4&pid=1-s2.0-S0747717189800409-main.pdf</a></div>
+  <div>
+    Notes:
+    <ul>
+      <li>Discusses several sorting algorithms.</li>
+      <li>Describes, on the pages 565 and 566, an algorithm norned <i>sleepsort</i>, which, however, does not partake of an identity with the nearly cognominant <i>sleep sort</i> concept adduced by an anonymous user of the 4chan imageboard in 2011.</li>
+      <li>The <i>sleepsort</i> program in this source constitutes a discovery by a purposeful tracing of a branch in the <i>mergesort</i> derivation.</li>
     </ul>
   </div>
 </p>
