@@ -272,7 +272,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 <p>
   A conspection upon the desiderated metric destitute of the host system's affluence most likely approach an imputation of
   
-  $$O(\text{max}(input))
+  $$O(\text{max}(input))$$
   
   for an input sequence $input$, a supputation aware of the largest element's delay as the effective upper threshold for a processing's conclusion.[tuckfield2021dive]
 </p>
