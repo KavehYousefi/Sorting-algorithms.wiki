@@ -46,7 +46,7 @@ example usage:
 
 <h2>Formal Definition</h2>
 <p>
-  A rather informal species elucidation shall adhibit an aperçu concerning the procedure's nature, ere augmented stringency in the formulation is supplied in a piece of pseudocode:
+  A rather informal species of elucidation shall adhibit an aperçu concerning the procedure's nature, ere augmented stringency in the formulation is supplied in a piece of pseudocode:
 </p>
 
 <p>Given</p>
@@ -260,19 +260,6 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
     (the numeric-vector output-sequence)))
 ```
 
-<h1>Assessment</h1>
-Sleep sort's properties, in particular its performance and its frailties, have been the subject of chiefly informal online disquisitions ([stackoverflow2011q6474318], [quora2012whatissleepsort], [reddit2020_4chansleepsort]).
-
-<h2>Dependencies</h2>
-The algorithm's exact behavior constitutes a dependency upon several aspects:
-<ul>
-  <li><strong>The programming language's delay facility:</strong> The underlying language's prorogation mechanism in its foundational nature, that is, the presence as well as the granularity, influence the sorting behest's actual timing. QBasic's <code>sleep</code> statement, as a forbisen, admits merely integral values as specifiers for seconds, whereas Java accommodates a range of milliseconds through nanoseconds mediated by the same type when utilizing the method <code>Thread.sleep(…)</code>; bash and Common Lisp extend the cognominant operation's range into floating-point precision, which subsumes the contingency for fractions of seconds, protruding into the milliseconds realm.</li>
-  
-  <li><strong>Timer reliability:</strong> A second facette of the temporal facility, independent of its granular conformation, relates to the timing device's accuracy in its sampling. Even if, theoretically, vouching for milliseconds or nanoseconds in its clock's subdivision, the scheduling may still deviate from a punctual delivery. This means, as an example, that a thread homologated to schedule for activation after 500 milliseconds may not actually be triggered at such pace, but rather, say, just after 510 milliseconds — depending on the system's intrinsics, capabilities, and current state.</li>
-  
-  <li><strong>The priority queue:</strong> An ultimate bailiwick accorded to the operating system, the management of threads or processes in the desinent instance relays to the infrastructure's tier endowed with the competence of a responsible priority queue. A user on the platform <i>reddit</i> ([reddit2020_4chansleepsort]), an example being adduced, reports that the Linux scheduler's temporal performance has degraded from $O(1)$ to $O(\text{log}(N))$ in more recent versions.</li>
-</ul>
-
 <h2>Time Complexity</h2>
 <p>
   The measurement of sleep sort's performance in terms of temporal impositions constitutes an exercise encumbered with several convolutions, accruing to the points explicated in the preceding section its dioristic respondency to the processed data items' own forms, that is, the input elements as qualities in addition to their quantitative assessment. In its foundational principle, sleep sort relays the intricateness woning in the input sequence elements' correct arrangement to the efforts of the implementing programming language and its host infrastructure, in particular the operating system's task scheduler, by whose mediation a kenspeckle mete of opacity is introduced into the analysis.
@@ -280,8 +267,19 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
 <p>
   As is the wont with common supputations of the <i>big O</i> metric, the handling of objects proceeds in a Procrustean manner: each such member is considered an atomic entity of equipollent contribution to its peers. A raminification of this avenue in consideration, the quantity as a paravaunt and exclusive property participates in the $O$ reckoning.
 </p>
+
+<h3>Implementation-Independent Reckoning</h3>
 <p>
-  Sleep sort's haecceity inflicts a congenital infraction to this system: Not only the quantity, but the elements as values themselves ought to be adhibited attention during the $O$ calculation process.
+  A conspection upon the desiderated metric destitute of the host system's affluence most likely approach an imputation of
+  
+  $$O(\text{max}(input))
+  
+  for an input sequence $input$, a supputation aware of the largest element's delay as the effective upper threshold for a processing's conclusion.[tuckfield2021dive]
+</p>
+
+<h3>Implementation-Dependent Reckoning</h3>
+<p>
+  Sleep sort's haecceity inflicts a congenital infraction to this system: Not only the quantity, but the elements as values themselves ought to be adhibited attention during the $O$ calculation process, and, as an advenient factor, the responsible system's thread scheduler.
 </p>
 <p>
   Belwariar ([belwariar2023sleepsort]) proposes a time complexity of
@@ -298,6 +296,75 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
   The two constituents' champarty produces sleep sort's estimated complexity:
   $$O(\text{sleepSort}) = O(\text{insertionTime}) + O(\text{maximumDelayTime}) = O(N \text{log}(N) + \text{max}(input))$$
 </p>
+
+
+<h1>Assessment</h1>
+Sleep sort's properties, in particular its performance and its frailties, have been the subject of preponderantly informal online disquisitions ([stackoverflow2011q6474318], [quora2012whatissleepsort], [reddit2020_4chansleepsort]), albeit recent literature commits in sparse occasions to this wike.[tuckfield2021dive]
+
+<h2>Dependencies</h2>
+The algorithm's exact behavior constitutes a dependency upon several aspects:
+<ul>
+  <li>The programming language's delay facility.</li>
+  <li>The timer reliability.</li>
+  <li>The operating system's priority queue.</li>
+</ul>
+
+A further elaboration's dation shall attend with enhanced sophistication to the material.
+
+<strong>The programming language's delay facility:</strong> The underlying language's prorogation mechanism in its foundational nature, that is, the presence as well as the granularity, influence the sorting behest's actual timing. QBasic's <code>sleep</code> statement, as a forbisen, admits merely integral values as specifiers for seconds, whereas Java accommodates a range of milliseconds through nanoseconds mediated by the same type when utilizing the method <code>Thread.sleep(…)</code>; bash and Common Lisp extend the cognominant operation's range into floating-point precision, which subsumes the contingency for fractions of seconds, protruding into the milliseconds realm.
+
+<strong>The timer reliability:</strong> A second facette of the temporal facility, independent of its granular conformation, relates to the timing device's accuracy in its sampling. Even if, theoretically, vouching for milliseconds or nanoseconds in its clock's subdivision, the scheduling may still deviate from a punctual delivery. This means, as an example, that a thread homologated to schedule for activation after 500 milliseconds may not actually be triggered at such pace, but rather, say, just after 510 milliseconds — depending on the system's intrinsics, capabilities, and current state.
+
+<strong>The operating system's priority queue:</strong> An ultimate bailiwick accorded to the operating system, the management of threads or processes in the desinent instance relays to the infrastructure's tier endowed with the competence of a responsible priority queue. A user on the platform <i>reddit</i> ([reddit2020_4chansleepsort]), an example being adduced, reports that the Linux scheduler's temporal performance has degraded from $O(1)$ to $O(\text{log}(N))$ in more recent versions.
+
+
+
+<h2>Advantages</h2>
+As delivered to any witness' conspectuity, sleep sort's operation principle subscribes to a very simplistic approach that barters most explicitness in computational efforts to the bailiwick of the programming language's, and ultimately, the host system's thread scheduler.
+
+<h2>Disadvantages</h2>
+<p>
+  Sleep sort's eath conformation offers an agathokakological facette, a woning to both its fortitude and its hamartia. The latter aspect derives from the implications that target its elements and its infrastructure.[tuckfield2021dive] 
+</p>
+
+<h3>Incompatibility with Negative Numbers</h3>
+<p>
+  The most conspicable, and aiblins most peisant, frailty accommodated its commorancy in the algorithm pertains to the incapability to process, in its verbatim state, negative numbers, as delays are exclusively sensible for non-negative numbers from the integral or floating-point range.
+</p>
+
+<h3>Dependency upon Software and Hardware Capabilities</h3>
+<p>
+  A prerequisite of sleep sort's capacitation is only satisfied if the software or hardware provide the concurrency implements for simulating a rest and resumption for activities. Such competences' absence from any of these substrates most likely render the algorithm a thing of impossibility.
+</p>
+
+<h3>Weak Determinism and Correctness Guarantee</h3>
+<p>
+  The result's correctness resides under the purview of the thread scheduling component — a factor usually beyond the influence of the application programmer, and, <i>a fortiori</i>, eloigned from veridical predictability, as the scheduler, which holds in particular for elements compressed into intimiate vicinage by their values, is homologated to modulate its threads' execution or be rather cavalier with the principles of patration in concurrency. Such deportment may exchange the thread order and, as a consectary, the sorting arrangement in the output sink.
+</p>
+
+<h3>Idiosyncratic Runtime Complexity</h3>
+<p>
+  Sleep sort's lacuna in regards to its time complexity's determinism, the $O$ metric, issues in a great mete from a dependency upon the input elements' numeric values, rather than their quantity, a fact whose governance by its own proprium operates withershins to the basic principles of common runtime computations that eschew the individual constituent's identity.
+</p>
+<p>
+  As an example adduced, a sequence of 1000 elements in the closed interval from inclusive zero (0) to inclusive two (2) intended for sorting is entalented with a far superior celerity in its processing than a singleton list of the element with the value 1000, as the former may delay their insertion's entirety by a maximum of two (2) seconds, while the latter appropriates a duration of 1000 seconds.
+</p>
+<p>
+  The overall sorting process' duration constitutes in its ultimity a variable on the upper extremum among the input sequence's members, forecause the largest element dictates by its imposed delay the termination point. The worst case, hence, involves a tantamount of the greatest object to sort.
+</p>  
+
+
+<h1>Practical Utilization</h1>
+The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its eligibility for pragmatic purposes; however, a daimen set of instances serve to alleviate its status as a pure mateotechny.
+
+<h2>Waiting Time for Autonomous Robots</h2>
+Tatabe et al. [tatebe2014movctrlrssi] avail themselves with the sleep sort algorithm as one of two possible warklumes for the determination of a machine's waiting time in their endeavor to maintain a network of autonomous robots. These agents engage in the pursuit of an ad-hoc network's castaldy by immediate intercourse and the usance of the <i>received signal strength indicator</i> (RSSI) metric. A treble of states, namely <i>waiting</i>, <i>moving</i>, and <i>reference</i>, among which the incipient behavior assumes the default circumstance, appertain at any moment to their definition. In order to transition from the waiting to the mobile state, an individually apportioned time span, the waiting time, is supputated, following one of two avenues: either a random number restricted to a specific range, or the sleep sort technique; the latter's relative stability and celerity has been the subject of plaudit by the authors.
+
+The same group of researchers, augmented by further participants, refers to sleep sort — contingently in a diminished role — in a subsequent project committed to <i>wireless mesh networks</i> (WMN) [tatebe2016effectdeploywmn], harnessing a twissel of <i>sleep sort coefficient</i>s.
+
+<h2>Workload Assignment in Web Servers</h2>
+The technique's beneficial attributes have experienced their incorporation in a circumstance imbued with elevated pertinence to pragmatism in the year 2020 by the <i>Puma</i> project, a web server implemented as a coefficiency of the Ruby programming language and the <i>Rack</i> web server interface, in its fifth rendition. The sleep sort algorithm's administration, pursued as a <i>ballon d'essai</i> contemporaneous to the release, intersperses points of heeding to the web socket by sorting the workers by ascending degree of their current workload: The “sleep” duration grows in commensuration with the busyness factor.[berkopec2020pumafaster]
+
 
 <h1>Bibliography</h1>
 <p>
@@ -403,6 +470,18 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
     </ul>
   </div>
 <p>
+
+<p>
+  <div>[berkopec2020pumafaster]</div>
+  <div>Nate Berkopec, <i>We Made Puma Faster With Sleep Sort</i>, September 17th, 2020</div>
+  <div><a href="https://www.speedshop.co/2020/09/17/we-made-puma-faster-with-sleep-sort.html" target="_blank">https://www.speedshop.co/2020/09/17/we-made-puma-faster-with-sleep-sort.html</a></div>
+  <div>
+    Notes:
+    <ul>
+      <li>Describes one of the experimental performance features of <i>Puma 5</i>, a Ruby/Rack web server built for parallelism, nevened <code>wait_for_less_busy_worker</code>, the same utilizes a variation of the sleep sort in order to diminish latency through the insertion of modest prorogation to the listening on a worker's socket.</li>
+    </ul>
+  </div>
+</p>
 
 <p>
   <div>[bl0ckeduser2020geniussortalg]</div>
@@ -618,6 +697,19 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
 </p>
 
 <p>
+  <div>stackoverflow2017q163748</div>
+  <div>The Stack Overflow contributors, <i>How to do "Sleep sort" for negative numbers as well? [closed]</i>, May 19th, 2017</div>
+  <div><a href="https://codereview.stackexchange.com/questions/163748/how-to-do-sleep-sort-for-negative-numbers-as-well" target="_blank">https://codereview.stackexchange.com/questions/163748/how-to-do-sleep-sort-for-negative-numbers-as-well</a></div>
+  <div>
+    Notes:
+    <ul>
+      <li>Discusses contingencies for the extension of sleep sort's capabilities to include negative numbers.</li>
+      <li>Redes the detection of the minimum element from the input sequence and its utilization as an offset for the sleeping routine.</li>
+    </ul>
+  </div>
+</p>
+
+<p>
   <div>[stackoverflow2020q59601665]<div>
   <div>The Stack Overflow contributors, <i>Trying to fork a process in bash script</i>, January 5th, 2020</div>
   <div><a href="https://stackoverflow.com/questions/59601665/trying-to-fork-a-process-in-bash-script" target="_blank">https://stackoverflow.com/questions/59601665/trying-to-fork-a-process-in-bash-script</a></div>
@@ -626,5 +718,75 @@ The algorithm's exact behavior constitutes a dependency upon several aspects:
       <li>Discusses the forking of processes in bash, realized via the <code>&</code> option.</li>
       <li>Mentions that an immediate “fork” command is not available in bash.</li>
       <li>Instead, its effect can be simulated via <code>&</code>.</li>
+  </div>
+</p>
+
+<p>
+  <div>[tatebe2014movctrlrssi]</div>
+  <div>Naoki Tatebe, Toshinori Kagawa, Kiyohiko Hattori, <i>自律ロボット群の通信電波強度を均等化する移動制御法 (Movement control method to equalize RSSI of autonomous robots)</i> (Japanese), 2014</div>
+  <div><a href="https://www.jstage.jst.go.jp/article/jsmermd/2014/0/2014__2A2-X02_1/_pdf" target="_blank">https://www.jstage.jst.go.jp/article/jsmermd/2014/0/2014__2A2-X02_1/_pdf</a></div>
+  <div>Notes:
+    <ul>
+      <li>Please note that the text, for my personal, comprehension has been translated from its Japanese original to an English language variant by adminiculum of the <i>Google Translate</i> online service, located under <a href="https://translate.google.com/" target="_blank">https://translate.google.com/</a>.</li>
+      <li>Translated title and subtitle: <i>Movement control method to equalize RSSI of autonomous robots</i></li>
+      <li>Demonstrates a newly developed algorithm for the generation of ad-hoc networks that employs a mickle quantity of small autonomous robots, the same avail themselves with immediate communication and the <i>received signal strength indicator</i> (RSSI) metric in order to maintain the appropriated distances among each other.</li>
+      <li>At any instant, a disjunct set of states may be assumed by a robot: <i>standby</i>, <i>moving</i>, or <i>reference</i>.</li>
+      <li>At its inchoation, each robot resides in the standby state.</li>
+      <li>All waiting robots determine an individual suspension time based on a random value, ensuing from whose passage the moving state is instigated.</li>
+      <li>Two methods are proposed for the waiting time reckoning, one being a random method whose random numbers obey to a specified range; the other employs sleep sort.</li>
+      <li>
+        As an alternative to ranged random numbers, the formula (labeled as Equation (1))
+          $$T_{n} = x * (N_{n} * a + b)$$
+        in conjunction with sleep sort is utilized to determine the waiting time $T_{n}$ after which a abiding robot is rendered a mobile agent.
+      </li>
+      <li>
+        It is stated that the sleep sort method, while not the fastest solution, provides relative stability and yet fast results.
+      </li>
+      <li>The results obtained by the sleep sort variant are supputated as commendable.</li>
+    </ul>
+  </div>
+</p>
+
+<p>
+  <div>[tatebe2016effectdeploywmn]</div>
+  <div>Naoki Tatebe, Kiyohiko Hattori, Toshinori Kagawa, Yasunori Owada, Kiyoshi Hamaguchi, Keiki Takadama, <i>受信電波強度を用いた効率的な自律ロボット群展開制御による無線通信網構築—災害時の障害を抽象化した行動不能率による検証— (Effective Deployment of Wireless Mesh Network Using Mobile Robots Based on RSSI —Performance Evaluation from the View Point of Movement Impossibility Rate—)</i> (Japanese), 2016</div>
+  <div><a href="https://www.jstage.jst.go.jp/article/sicetr/52/3/52_160/_pdf" target="_blank">https://www.jstage.jst.go.jp/article/sicetr/52/3/52_160/_pdf</a></div>
+  <div>Notes:
+    <ul>
+      <li>Please note that the text, for my personal, comprehension has been translated from its Japanese original to an English language variant by adminiculum of the <i>Google Translate</i> online service, located under <a href="https://translate.google.com/" target="_blank">https://translate.google.com/</a>.</li>
+      <li>Translated title and subtitle: <i></i></li>
+      <li>Demonstrates a newly developed deployment method of <i>wireless mesh network</i> (WMN).</li>
+      <li>Utilizes a group of mobile robots, their accoutrements entailing a wireless transceiver</li>
+      <li>Radio signal strength indicators (RSSI) are used to deploy the WMN.</li>
+      <li>Mentions the sleep sort algorithm in the context of <i>sleep sort coefficients</i>.</li>
+    </ul>
+  </div>
+</p>
+
+<p>
+  <div>[tuckfield2021dive]</div>
+  <div>
+    Bradford Tuckfield,
+    <i>Dive Into Algorithms: A Pythonic Adventure for the Intrepid Beginner</i>, 2021; “Chapter 4: Sorting and Searching”, pages 70–72;
+    published by <i>No Starch Press</i>
+  </div>
+  <div>
+    Notes:
+    <ul>
+      <li>Describes the sleep sort algorithm.</li>
+      <li>Demonstrates an implementation in the Python programming language.</li>
+      <li>Mentions the dioristic dependency of the algorithm of the size of its elements </li>
+      <li>Estimates a runtime performance of $O(\text{max}(list))$ for an input sequence $list$.</li>
+      <li>Enumerates several disadvantages:
+        <ul>
+          <li>Cannot sort sequences comprehending negative numbers.</li>
+          <li>Execution depends on outliers: for example, an input sequence length of 1000 elements conditions a minimum runtime of 1000 seconds.</li>
+          <li>Elements whose values are in a close vicinage may be inserted in the wrong order if a perfect concurrency in the thread execution does not transpire.</li>
+          <li>The presence and quality of the threading capabilities depend upon the executing system's hardware and software.</li>
+          <li>The runtime performance, or <i>big O</i>, constitutes an unreliable factor because of the influence of the elements to sort as values.</li>
+        </ul>
+      </li>
+      <li>Enumerates its dioristic nature and it representing “a fascinating new generation of algorithms”, the same are “native to computers”.</li>
+    </ul>
   </div>
 </p>
