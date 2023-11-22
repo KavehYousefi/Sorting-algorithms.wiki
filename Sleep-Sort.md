@@ -741,7 +741,7 @@ This more recent algorithm should not be confounded with a nearly cognominant so
       <li>
         As an alternative to ranged random numbers, the formula (labeled as Equation (1))
           $$T_{n} = x * (N_{n} * a + b)$$
-        in conjunction with sleep sort is utilized to determine the waiting time $T_{n}$ after which a abiding robot is rendered a mobile agent.
+        in conjunction with sleep sort is utilized to determine the waiting time $T_{n}$ after which an abiding robot is rendered a mobile agent.
       </li>
       <li>
         It is stated that the sleep sort method, while not the fastest solution, provides relative stability and yet fast results.
@@ -759,7 +759,7 @@ This more recent algorithm should not be confounded with a nearly cognominant so
     <ul>
       <li>Please note that the text, for my personal, comprehension has been translated from its Japanese original to an English language variant by adminiculum of the <i>Google Translate</i> online service, located under <a href="https://translate.google.com/" target="_blank">https://translate.google.com/</a>.</li>
       <li>Demonstrates a newly developed deployment method of <i>wireless mesh network</i> (WMN).</li>
-      <li>Utilizes a group of mobile robots, their accoutrements entailing a wireless transceiver</li>
+      <li>Utilizes a group of mobile robots, their accoutrements entailing a wireless transceiver.</li>
       <li>Radio signal strength indicators (RSSI) are used to deploy the WMN.</li>
       <li>Mentions the sleep sort algorithm in the context of <i>sleep sort coefficients</i>.</li>
     </ul>
