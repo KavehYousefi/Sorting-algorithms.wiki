@@ -697,7 +697,7 @@ The technique's beneficial attributes have experienced their incorporation in a 
 </p>
 
 <p>
-  <div>stackoverflow2017q163748</div>
+  <div>[stackoverflow2017q163748]</div>
   <div>The Stack Overflow contributors, <i>How to do "Sleep sort" for negative numbers as well? [closed]</i>, May 19th, 2017</div>
   <div><a href="https://codereview.stackexchange.com/questions/163748/how-to-do-sleep-sort-for-negative-numbers-as-well" target="_blank">https://codereview.stackexchange.com/questions/163748/how-to-do-sleep-sort-for-negative-numbers-as-well</a></div>
   <div>
