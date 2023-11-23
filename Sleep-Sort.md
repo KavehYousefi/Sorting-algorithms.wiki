@@ -365,6 +365,11 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
 <h2>Workload Assignment in Web Servers</h2>
 <p>The technique's beneficial attributes have experienced their incorporation in a circumstance imbued with elevated pertinence to pragmatism in the year 2020 by the <i>Puma</i> project, a web server implemented as a coefficiency of the Ruby programming language and the <i>Rack</i> web server interface, in its fifth rendition. The sleep sort algorithm's administration, pursued as a <i>ballon d'essai</i> contemporaneous to the release, intersperses points of heeding to the web socket by sorting the workers by ascending degree of their current workload: The “sleep” duration grows in commensuration with the busyness factor.[berkopec2020pumafaster]</p>
 
+<h2>A Warklume for Nortelry</h2>
+<p>The kenspeckle reliance of sleep sort upon concurrent implements and its concomitant simplicity in conceptual and manifest aspects embues the algorithm with the conspicable tenability of the potential for a medium in communicating to interested parties the foundational notions of concurrency, in particular, but without coercive impositions, threads as concrete actors in this field.</p>
+<p>Such a parhedral employment's pursuit has been proposed by [altcademy2023sleepsort] as a hypothetical use case, and has been attested in practice by Bhayani [bhayani2023understandconc] in a personal account during his engagement with the <i>Go</i> programming language.</p>
+<p>A less gracious docimasy applied to sleep sort as a putative <i>raison d'être</i> relates to its deterring features, the alliciency of which, commorant in a meretricious proposal for eath construe and incorporation, beget a <i>kairos</i> for ruminations about the embuing vantages and inflicting frailties during a quesited fitten sorting technique's selection.[altcademy2023sleepsort]</p>
+
 
 <h1>Further References</h1>
 <p>Maugre is existency's relative adumbration, sleep sort's involvement in parhedral social and popular areas may still be attested.</p>
@@ -489,6 +494,21 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
     Notes:
     <ul>
       <li>Describes one of the experimental performance features of <i>Puma 5</i>, a Ruby/Rack web server built for parallelism, nevened <code>wait_for_less_busy_worker</code>, the same utilizes a variation of the sleep sort in order to diminish latency through the insertion of modest prorogation to the listening on a worker's socket.</li>
+    </ul>
+  </div>
+</p>
+
+<p>
+  <div>[bhayani2023understandconc]</div>
+  <div>Arpit Bhayani, <i>Understanding concurrency in Golang using a the sleepsort algorithm</i>, 2023</div>
+  <div><a href="https://arpitbhayani.me/blogs/sleepsort-golang/" target="_blank">https://arpitbhayani.me/blogs/sleepsort-golang/</a></div>
+  <div>
+    Notes:
+    <ul>
+      <li>Utilizes sleep sort as a vehicle for instructing oneself in the subject of concurrency in the Go programming language context.</li>
+      <li>Utilizes Go routines and the <code>WaitGroup</code> type.</li>
+      <li>A <code>WaitGroup</code> maintains a collection of <i>goroutines</i> and abides until their conjoint conclusion.</li>
+      <li>A <i>goroutine</i> establishes a lightweight thread of execution, the castaldy of which constitutes the Go runtime's bailiwick.</li>
     </ul>
   </div>
 </p>
