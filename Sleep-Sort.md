@@ -109,7 +109,7 @@ end function
 An exemplary implementation in Common Lisp shall follow, the same requires the <i>Quicklisp</i> library manager [beane2015quicklispbeta] and the <i>Bordeaux-Threads</i> library [ionescu2016bordeauxthreads] in order to provide the multithreading capabilities tharfed by the algorithm:
 </p>
 
-```
+```cl
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 ;; -- Import of libraries and definition of package.               -- ;;
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
