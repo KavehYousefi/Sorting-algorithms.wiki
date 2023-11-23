@@ -272,7 +272,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 <p>
   A conspection upon the desiderated metric destitute of the host system's affluence most likely approach an imputation of
   
-  $$O(\text{max}(input))$$
+  $$O(\max(input))$$
   
   for an input sequence $input$, a supputation aware of the largest element's delay as the effective upper threshold for a processing's conclusion.[tuckfield2021dive]
 </p>
@@ -283,18 +283,18 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 </p>
 <p>
   Belwariar ([belwariar2023sleepsort]) proposes a time complexity of
-  $$O(N \text{log}(N) + \text{max}(input))$$
-  for an input sequence $input$ with a tally of $N$ elements, where $\text{max}(input)$ designates the largest member.
+  $$O(N \log(N) + \max(input))$$
+  for an input sequence $input$ with a tally of $N$ elements, where $\max(input)$ designates the largest member.
 </p>
 <p>
-  The solution derives from two distinct provenances: Imprimis, the thread castaldy is naturally relayed to the operating system's (OS) scheduling component, the priority queue, its most common crebritude in expected performance, begotten by its induction of all $input$ elements, resolves to $O(N \text{log}(N))$.
+  The solution derives from two distinct provenances: Imprimis, the thread castaldy is naturally relayed to the operating system's (OS) scheduling component, the priority queue, its most common crebritude in expected performance, begotten by its induction of all $input$ elements, resolves to $O(N \log(N))$.
 </p>
 <p>
-  Its second moeity, $O(\text{max}(input))$, emanates from the resting threads, the same are awoken in a sequence commensurate to each element's represented duration; the largest among which, denoted as $\text{max}(input)$, produces the worst case.
+  Its second moeity, $O(\max(input))$, emanates from the resting threads, the same are awoken in a sequence commensurate to each element's represented duration; the largest among which, denoted as $\text{max}(input)$, produces the worst case.
 </p>
 <p>
   The two constituents' champarty produces sleep sort's estimated complexity:
-  $$O(\text{sleepSort}) = O(\text{insertionTime}) + O(\text{maximumDelayTime}) = O(N \text{log}(N) + \text{max}(input))$$
+  $$O(sleepSort) = O(insertionTime) + O(maximumDelayTime) = O(N \log(N) + \max(input))$$
 </p>
 
 
@@ -315,7 +315,7 @@ A further elaboration's dation shall attend with enhanced sophistication to the 
 
 <strong>The timer reliability:</strong> A second facette of the temporal facility, independent of its granular conformation, relates to the timing device's accuracy in its sampling. Even if, theoretically, vouching for milliseconds or nanoseconds in its clock's subdivision, the scheduling may still deviate from a punctual delivery. This means, as an example, that a thread homologated to schedule for activation after 500 milliseconds may not actually be triggered at such pace, but rather, say, just after 510 milliseconds — depending on the system's intrinsics, capabilities, and current state.
 
-<strong>The operating system's priority queue:</strong> An ultimate bailiwick accorded to the operating system, the management of threads or processes in the desinent instance relays to the infrastructure's tier endowed with the competence of a responsible priority queue. A user on the platform <i>reddit</i> ([reddit2020_4chansleepsort]), an example being adduced, reports that the Linux scheduler's temporal performance has degraded from $O(1)$ to $O(\text{log}(N))$ in more recent versions.
+<strong>The operating system's priority queue:</strong> An ultimate bailiwick accorded to the operating system, the management of threads or processes in the desinent instance relays to the infrastructure's tier endowed with the competence of a responsible priority queue. A user on the platform <i>reddit</i> ([reddit2020_4chansleepsort]), an example being adduced, reports that the Linux scheduler's temporal performance has degraded from $O(1)$ to $O(\log(N))$ in more recent versions.
 
 
 
@@ -445,11 +445,11 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
         <ul>
           <li>
             Assumes an overall time complexity of
-              <div><i>O(N * log(N) + max(input))</i>,</div>
+              <div>$O(N \log(N) + \max(input))$,</div>
             where
             <ul>
-              <li><i>input</i> — the input array</li>
-              <li><i>N</i> — number of elements in the input array.</li>
+              <li>$input$ — the input array</li>
+              <li>$N$ — number of elements in the $input$ array.</li>
             </ul>
           </li>
           <li>This is founded upon several points:
@@ -462,7 +462,7 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
                 </div>
                 <div>
                   ⇒ The insertion of all elements into this queue
-                     imposes the estimate of <i>O(N * log(N))</i>.
+                     imposes the estimate of $O(N\log(N))$.
                 </div>
               </li>
               <li>
@@ -473,7 +473,7 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
                   requires <i>O(threads[i])</i> to wake the <i>i</i>-th array element's thread.
                 </div>
                 <div>
-                  ⇒ Hence it will take a maximum of <i>O(max(input))</i> for
+                  ⇒ Hence it will take a maximum of $O(\max(input))$ for
                      the largest element's thread to awake.
                 </div>
               </li>
@@ -839,7 +839,7 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
       <li>Describes the sleep sort algorithm.</li>
       <li>Demonstrates an implementation in the Python programming language.</li>
       <li>Mentions the dioristic dependency of the algorithm of the size of its elements </li>
-      <li>Estimates a runtime performance of $O(\text{max}(list))$ for an input sequence $list$.</li>
+      <li>Estimates a runtime performance of $O(\max(list))$ for an input sequence $list$.</li>
       <li>Enumerates several disadvantages:
         <ul>
           <li>Cannot sort sequences comprehending negative numbers.</li>
