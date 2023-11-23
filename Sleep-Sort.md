@@ -358,16 +358,22 @@ As delivered to any witness' conspectuity, sleep sort's operation principle subs
 The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its eligibility for pragmatic purposes; however, a daimen set of instances serve to alleviate its status as a pure mateotechny.
 
 <h2>Waiting Time for Autonomous Robots</h2>
-Tatabe et al. [tatebe2014movctrlrssi] avail themselves with the sleep sort algorithm as one of two possible warklumes for the determination of a machine's waiting time in their endeavor to maintain a network of autonomous robots. These agents engage in the pursuit of an ad-hoc network's castaldy by immediate intercourse and the usance of the <i>received signal strength indicator</i> (RSSI) metric. A treble of states, namely <i>waiting</i>, <i>moving</i>, and <i>reference</i>, among which the incipient behavior assumes the default circumstance, appertain at any moment to their definition. In order to transition from the waiting to the mobile state, an individually apportioned time span, the waiting time, is supputated, following one of two avenues: either a random number restricted to a specific range, or the sleep sort technique; the latter's relative stability and celerity has been the subject of plaudit by the authors.
+<p>Tatabe et al. [tatebe2014movctrlrssi] avail themselves with the sleep sort algorithm as one of two possible warklumes for the determination of a machine's waiting time in their endeavor to maintain a network of autonomous robots. These agents engage in the pursuit of an ad-hoc network's castaldy by immediate intercourse and the usance of the <i>received signal strength indicator</i> (RSSI) metric. A treble of states, namely <i>waiting</i>, <i>moving</i>, and <i>reference</i>, among which the incipient behavior assumes the default circumstance, appertain at any moment to their definition. In order to transition from the waiting to the mobile state, an individually apportioned time span, the waiting time, is supputated, following one of two avenues: either a random number restricted to a specific range, or the sleep sort technique; the latter's relative stability and celerity has been the subject of plaudit by the authors.</p>
 
-The same group of researchers, augmented by further participants, refers to sleep sort — contingently in a diminished role — in a subsequent project committed to <i>wireless mesh networks</i> (WMN) [tatebe2016effectdeploywmn], harnessing a twissel of <i>sleep sort coefficient</i>s.
+<p>The same group of researchers, augmented by further participants, refers to sleep sort — contingently in a diminished role — in a subsequent project committed to <i>wireless mesh networks</i> (WMN) [tatebe2016effectdeploywmn], harnessing a twissel of <i>sleep sort coefficient</i>s.</p>
 
 <h2>Workload Assignment in Web Servers</h2>
-The technique's beneficial attributes have experienced their incorporation in a circumstance imbued with elevated pertinence to pragmatism in the year 2020 by the <i>Puma</i> project, a web server implemented as a coefficiency of the Ruby programming language and the <i>Rack</i> web server interface, in its fifth rendition. The sleep sort algorithm's administration, pursued as a <i>ballon d'essai</i> contemporaneous to the release, intersperses points of heeding to the web socket by sorting the workers by ascending degree of their current workload: The “sleep” duration grows in commensuration with the busyness factor.[berkopec2020pumafaster]
+<p>The technique's beneficial attributes have experienced their incorporation in a circumstance imbued with elevated pertinence to pragmatism in the year 2020 by the <i>Puma</i> project, a web server implemented as a coefficiency of the Ruby programming language and the <i>Rack</i> web server interface, in its fifth rendition. The sleep sort algorithm's administration, pursued as a <i>ballon d'essai</i> contemporaneous to the release, intersperses points of heeding to the web socket by sorting the workers by ascending degree of their current workload: The “sleep” duration grows in commensuration with the busyness factor.[berkopec2020pumafaster]</p>
+
+
+<h1>Further References</h1>
+<p>Maugre is existency's relative adumbration, sleep sort's involvement in parhedral social and popular areas may still be attested.</p>
+
+<p>A humorously limned card game desumes a parcel of its diorism, concomitant to its agnomination, from the sorting algorithm, claiming its participants' occupation to involve a personal metronomy, as the playing of a person's card shall concur in a tempestive manner during the game.[floorpi2020sleepsort]</p>
 
 
 <h1>Related Subjects</h1>
-This more recent algorithm should not be confounded with a nearly cognominant sorting program, <i>sleepsort</i>, discovered by Jonathan Traugott and presented in the year 1989, the same derives from a perquisition of <i>merge sort</i>.[traugott1989deductive]
+<p>This more recent algorithm should not be confounded with a nearly cognominant sorting program, <i>sleepsort</i>, discovered by Jonathan Traugott and presented in the year 1989, the same derives from a perquisition of <i>merge sort</i>.[traugott1989deductive]</p>
 
 
 <h1>Bibliography</h1>
@@ -497,6 +503,16 @@ This more recent algorithm should not be confounded with a nearly cognominant so
     </ul>
   </div>
 </p>
+
+<div>[floorpi2020sleepsort]</div>
+<div>The floorpi wiki contributors, <i>Sleep Sort - Floor Pi Wiki</i>, October 26th, 2020</div>
+<div><a href="https://thirdwest.scripts.mit.edu/~thirdwest/wiki/index.php?title=Sleep_Sort" target="_blank">https://thirdwest.scripts.mit.edu/~thirdwest/wiki/index.php?title=Sleep_Sort</a></div>
+<div>
+  Notes:
+  <ul>
+    <li>Describes a humorous card game whose pursuit is claimed to be occupied with the realization of the sleep sort algorithm, as the participants employ their retentive facilities as an instrinic metronome during the playing of their cards at the correct time.</li>
+  </ul>
+</div>
 
 <p>
   <div>[fukamachi2011sleepsortcl]</div>
@@ -660,6 +676,16 @@ This more recent algorithm should not be confounded with a nearly cognominant so
     </ul>
   </div>
 </p>
+
+<div>[stackoverflow2010q21082]</div>
+<div>The Stack Overflow contributors, <i>What is the most obscure sorting algorithm you know? [closed]</i>, November 24th, 2010</div>
+<div><a href="https://softwareengineering.stackexchange.com/questions/21082/what-is-the-most-obscure-sorting-algorithm-you-know" target="_blank">https://softwareengineering.stackexchange.com/questions/21082/what-is-the-most-obscure-sorting-algorithm-you-know</a></div>
+<div>
+  Notes:
+  <ul>
+    <li>Mentions sleep sort as a, at the time of its answer's posting, novel sorting algorithm of the obscure ilk.</li>
+  </ul>
+</div>
 
 <p>
   <div>[stackoverflow2011q6156541]</div>
