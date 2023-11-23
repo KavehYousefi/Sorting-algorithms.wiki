@@ -270,10 +270,8 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 
 <h3>Implementation-Independent Reckoning</h3>
 <p>
-  A conspection upon the desiderated metric destitute of the host system's affluence most likely approach an imputation of
-  
+  A conspection upon the desiderated metric destitute of the host system's affluence redes to approach an imputation of
   $$O(\max(input))$$
-  
   for an input sequence $input$, a supputation aware of the largest element's delay as the effective upper threshold for a processing's conclusion.[tuckfield2021dive]
 </p>
 
@@ -850,6 +848,19 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
         </ul>
       </li>
       <li>Enumerates its dioristic nature and it representing “a fascinating new generation of algorithms”, the same are “native to computers”.</li>
+    </ul>
+  </div>
+</p>
+
+<p>
+  <div>[w3resource2023javasleepsort]</div>
+  <div>The w3resource contributors, <i>Java: Sleep Sort Algorithm</i>, March 1st, 2023
+  <div><a href="https://www.w3resource.com/java-exercises/sorting/java-sorting-algorithm-exercise-17.php" target="_blank">https://www.w3resource.com/java-exercises/sorting/java-sorting-algorithm-exercise-17.php</a></div>
+  <div>
+    Notes:
+    <ul>
+      <li>Furnishes an implementation of sleep sort in the Java programming language.</li>
+      <li>Supplements a flowchart illustration of the program's workings.</li>
     </ul>
   </div>
 </p>
