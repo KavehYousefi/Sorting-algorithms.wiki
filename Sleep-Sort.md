@@ -210,7 +210,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 
 (defun prepare-thread-for-element (element output-sequence)
   "Creates a new thread for the ELEMENT which comprehends a resting, or
-   \"sleep\" of a tally of seconds equal to the ELEMENT's value, and its
+   \"sleep\", of a tally of seconds equal to the ELEMENT's value, and its
    subsequent insertion at the OUTPUT-SEQUENCE's tail, and thus
    generated thread instance."
   (declare (type non-negative-number element))
@@ -284,7 +284,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
   Sleep sort's haecceity inflicts a congenital infraction to this system: Not only the quantity, but the elements as values themselves ought to be adhibited attention during the $O$ calculation process, and, as an advenient factor, the responsible system's thread scheduler.
 </p>
 <p>
-  Belwariar ([belwariar2023sleepsort]) proposes a time complexity of
+  Belwariar [belwariar2023sleepsort] proposes a time complexity of
   $$O(N \log(N) + \max(input))$$
   for an input sequence $input$ with a tally of $N$ elements, where $\max(input)$ designates the largest member.
 </p>
@@ -301,7 +301,7 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 
 
 <h1>Assessment</h1>
-Sleep sort's properties, in particular its performance and its frailties, have been the subject of preponderantly informal online disquisitions ([stackoverflow2011q6474318], [quora2012whatissleepsort], [reddit2020_4chansleepsort]), albeit recent literature commits in sparse occasions to this wike.[tuckfield2021dive]
+Sleep sort's properties, in particular its performance and its frailties, have been the subject of preponderantly informal online disquisitions [stackoverflow2011q6474318], [quora2012whatissleepsort], [reddit2020_4chansleepsort], albeit recent literature commits in sparse occasions to this wike.[tuckfield2021dive]
 
 <h2>Dependencies</h2>
 The algorithm's exact behavior constitutes a dependency upon several aspects:
@@ -317,7 +317,7 @@ A further elaboration's dation shall attend with enhanced sophistication to the 
 
 <strong>The timer reliability:</strong> A second facette of the temporal facility, independent of its granular conformation, relates to the timing device's accuracy in its sampling. Even if, theoretically, vouching for milliseconds or nanoseconds in its clock's subdivision, the scheduling may still deviate from a punctual delivery. This means, as an example, that a thread homologated to schedule for activation after 500 milliseconds may not actually be triggered at such pace, but rather, say, just after 510 milliseconds — depending on the system's intrinsics, capabilities, and current state.
 
-<strong>The operating system's priority queue:</strong> An ultimate bailiwick accorded to the operating system, the management of threads or processes in the desinent instance relays to the infrastructure's tier endowed with the competence of a responsible priority queue. A user on the platform <i>reddit</i> ([reddit2020_4chansleepsort]), an example being adduced, reports that the Linux scheduler's temporal performance has degraded from $O(1)$ to $O(\log(N))$ in more recent versions.
+<strong>The operating system's priority queue:</strong> An ultimate bailiwick accorded to the operating system, the management of threads or processes in the desinent instance relays to the infrastructure's tier endowed with the competence of a responsible priority queue. A user on the platform <i>reddit</i> [reddit2020_4chansleepsort], an example being adduced, reports that the Linux scheduler's temporal performance has degraded from $O(1)$ to $O(\log(N))$ in more recent versions.
 
 
 
