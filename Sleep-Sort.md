@@ -100,6 +100,10 @@ function sleepSort (inputSequence : non-negative real[0..*])
 end function
 </pre>
 
+The following <i>Unified Modeling Language</i> (UML) sequence diagram shall serve in a coarse visual explication of sleep sort's principles:
+
+![Sleep-sort_sequence-diagram](https://github.com/KavehYousefi/Sorting-algorithms/assets/12713784/d10f01aa-67d8-4de3-922c-90f68725ad14)
+
 
 <h2>Implementation</h2>
 <p>
@@ -379,6 +383,12 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
 <p>This more recent algorithm should not be confounded with a nearly cognominant sorting program, <i>sleepsort</i>, discovered by Jonathan Traugott and presented in the year 1989, the same derives from a perquisition of <i>merge sort</i>.[traugott1989deductive]</p>
 
 
+<h1>Acknowledgments</h1>
+<p>
+  The UML diagrams have been created by adminiculum of the software <i>Microsoft Visio®</i>, augmented in its potential by Pavel Hruby's stencils and templates package.[hruby2013visiouml]
+</p>
+
+
 <h1>Bibliography</h1>
 <p>
   <div>[4chan2011geniussleepsort]</div>
@@ -539,6 +549,18 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
   <div>Notes:
     <ul>
       <li>Demonstrates an implementation of sleep sort in Common Lisp.</li>
+    </ul>
+  </div>
+</p>
+
+<p>
+  <div>[hruby2013visiouml]</div>
+  <div>Pavel Hruby, <i>Visio Stencil and Template for UML 2.5</i>, December 27th, 2013</div>
+  <div><a href="http://softwarestencils.com/uml/index.html" target="_blank">http://softwarestencils.com/uml/index.html</a></div>
+  <div>
+    Notes:
+    <ul>
+      <li>Offers the software <i>Visio stencils for UML and SysML</i>, containing UML stencils and templates for Microsoft Visio.</li>
     </ul>
   </div>
 </p>
