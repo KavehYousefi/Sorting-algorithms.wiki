@@ -91,7 +91,7 @@ function sleepSort (inputSequence : non-negative real[0..*])
     start thread
   end for
   
-  { Ensure all sortingThreads' complection by joining the same. }
+  { Ensure all sortingThreads' completion by joining the same. }
   for thread in sortingThreads do
     join thread
   end for
