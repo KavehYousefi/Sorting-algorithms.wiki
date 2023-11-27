@@ -184,8 +184,8 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 ;;; -------------------------------------------------------
 
 (deftype numeric-sequence ()
-  "The ``numeric-sequence'' type defines a list composed of zero or more
-   non-negative real numbers."
+  "The ``numeric-sequence'' type defines a sequence composed of zero or
+   more non-negative real numbers."
   '(sequence-of non-negative-number))
 
 ;;; -------------------------------------------------------
