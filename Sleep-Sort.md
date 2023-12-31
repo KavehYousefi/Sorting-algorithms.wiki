@@ -210,9 +210,9 @@ An exemplary implementation in Common Lisp shall follow, the same requires the <
 
 (defun prepare-thread-for-element (element output-sequence)
   "Creates a new thread for the ELEMENT which comprehends a resting, or
-   \"sleep\", of a tally of seconds equal to the ELEMENT's value, and its
-   subsequent insertion at the OUTPUT-SEQUENCE's tail, and thus
-   generated thread instance."
+   \"sleep\", of a tally of seconds equal to the ELEMENT's value, and
+   its subsequent insertion at the OUTPUT-SEQUENCE's tail, and returns
+   the thus generated thread instance."
   (declare (type non-negative-number element))
   (declare (type numeric-vector      output-sequence))
   (the bt:thread
