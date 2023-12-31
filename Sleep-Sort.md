@@ -374,7 +374,7 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
 
 
 <h1>Further References</h1>
-<p>Maugre is existency's relative adumbration, sleep sort's involvement in parhedral social and popular areas may still be attested.</p>
+<p>Maugre its existency's relative adumbration, sleep sort's involvement in parhedral social and popular areas may still be attested.</p>
 
 <p>A humorously limned card game desumes a parcel of its diorism, concomitant to its agnomination, from the sorting algorithm, claiming its participants' occupation to involve a personal metronomy, as the playing of a person's card shall concur in a tempestive manner during the game.[floorpi2020sleepsort]</p>
 
@@ -572,6 +572,21 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
   <div>Notes:
     <ul>
       <li>Describes the Common Lisp concurrency library <i>Bordeaux Threads</i>.</li>
+    </ul>
+  </div>
+</p>
+
+<p>
+  <div>[non2020sleepsortalg]</div>
+  <div>Dmitry Non, <i>Sleep sort algorithm</i>, in <i>Weird Programming</i>, July 2nd, 2020</div>
+  <div><a href="https://weird-programming.dev/algorithms/sleep-sort.html" target="_blank">https://weird-programming.dev/algorithms/sleep-sort.html</a></div>
+  <div>
+    Notes:
+    <ul>
+      <li>Furnishes an enumerated stepwise description of sleep sort.</li>
+      <li>Demonstrates implementations in the programming languages Clojure, Go, and Ruby.</li>
+      <li>Treats of the performance and usability aspects.</li>
+      <li>Proposes solutions to common problems, namely, multiplication factors and an extension to negative numbers by a dedicated data structure's adminiculum.</li>
     </ul>
   </div>
 </p>
