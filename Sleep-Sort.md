@@ -532,6 +532,20 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
   </div>
 </p>
 
+<p>
+  <div>[christian2016algorithms]</div>
+  <div>Brian Christian, Tom Griffiths, <i>Algorithms to Live By: The Computer Science of Human Decisions</i> (2016), page 282; ISBN-13: 9781627790376; ISBN-10: 1627790373, date of publication: April 19th, 2016; published by Henry Holt and Company</div>
+  <div>
+    Notes:
+    <ul>
+      <li>Touches the subject of sleep sort in a quick and cursory manner.</li>
+      <li>Subsumes the algorithm into a “beyond-comparison sorting theory”, as the input items are not directly juxtaposed.</li>
+      <li>Mentions the subterfuge exercised by the algorithm in its claim of efficacy and feasibility.</li>
+      <li>Reckons the dependency upon the input items' size, rather than their tally, as “intoxicating”.</li>
+    </ul>
+  </div>
+</p>
+
 <div>[floorpi2020sleepsort]</div>
 <div>The floorpi wiki contributors, <i>Sleep Sort - Floor Pi Wiki</i>, October 26th, 2020</div>
 <div><a href="https://thirdwest.scripts.mit.edu/~thirdwest/wiki/index.php?title=Sleep_Sort" target="_blank">https://thirdwest.scripts.mit.edu/~thirdwest/wiki/index.php?title=Sleep_Sort</a></div>
