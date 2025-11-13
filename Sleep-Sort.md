@@ -826,7 +826,7 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
   <div><a href="https://www.jstage.jst.go.jp/article/jsmermd/2014/0/2014__2A2-X02_1/_pdf" target="_blank">https://www.jstage.jst.go.jp/article/jsmermd/2014/0/2014__2A2-X02_1/_pdf</a></div>
   <div>Notes:
     <ul>
-      <li>Please note that the text, for my personal, comprehension has been translated from its Japanese original to an English language variant by adminiculum of the <i>Google Translate</i> online service, located under <a href="https://translate.google.com/" target="_blank">https://translate.google.com/</a>.</li>
+      <li>Please note that the text, for my personal comprehension, has been translated from its Japanese original to an English language variant by adminiculum of the <i>Google Translate</i> online service, located under <a href="https://translate.google.com/" target="_blank">https://translate.google.com/</a>.</li>
       <li>Translated title and subtitle: <i>Movement control method to equalize RSSI of autonomous robots</i>.</li>
       <li>Demonstrates a newly developed algorithm for the generation of ad-hoc networks that employs a mickle quantity of small autonomous robots, the same avail themselves with immediate communication and the <i>received signal strength indicator</i> (RSSI) metric in order to maintain the appropriated distances among each other.</li>
       <li>At any instant, a disjunct set of states may be assumed by a robot: <i>standby</i>, <i>moving</i>, or <i>reference</i>.</li>
@@ -852,7 +852,7 @@ The pecularities commorant in sleep sort, nearly perforce, ostend to vitiate its
   <div><a href="https://www.jstage.jst.go.jp/article/sicetr/52/3/52_160/_pdf" target="_blank">https://www.jstage.jst.go.jp/article/sicetr/52/3/52_160/_pdf</a></div>
   <div>Notes:
     <ul>
-      <li>Please note that the text, for my personal, comprehension has been translated from its Japanese original to an English language variant by adminiculum of the <i>Google Translate</i> online service, located under <a href="https://translate.google.com/" target="_blank">https://translate.google.com/</a>.</li>
+      <li>Please note that the text, for my personal comprehension, has been translated from its Japanese original to an English language variant by adminiculum of the <i>Google Translate</i> online service, located under <a href="https://translate.google.com/" target="_blank">https://translate.google.com/</a>.</li>
       <li>Demonstrates a newly developed deployment method of <i>wireless mesh network</i> (WMN).</li>
       <li>Utilizes a group of mobile robots, their accoutrements entailing a wireless transceiver.</li>
       <li>Radio signal strength indicators (RSSI) are used to deploy the WMN.</li>
